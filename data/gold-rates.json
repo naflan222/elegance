@@ -1,30 +1,30 @@
 {
   "status": "ok",
-  "as_of": "2026-12-07T13:55:03+05:30",
+  "as_of": "2026-12-08T14:40:03+05:30",
   "verification_mode": "single_source",
   "currency": "LKR",
-  "spot_usd_per_oz": 3760.290039,
-  "usd_lkr": 332.590557,
+  "spot_usd_per_oz": 3795.290039,
+  "usd_lkr": 332.592365,
   "prices": {
     "24k": {
-      "per_gram": 40208.91,
-      "per_8g": 321671.3,
-      "per_troy_ounce": 1250636.96
+      "per_gram": 40583.39,
+      "per_8g": 324667.11,
+      "per_troy_ounce": 1262284.49
     },
     "22k": {
-      "per_gram": 36858.17,
-      "per_8g": 294865.35,
-      "per_troy_ounce": 1146417.21
+      "per_gram": 37201.44,
+      "per_8g": 297611.52,
+      "per_troy_ounce": 1157094.12
     },
     "21k": {
-      "per_gram": 35182.8,
-      "per_8g": 281462.38,
-      "per_troy_ounce": 1094307.34
+      "per_gram": 35510.47,
+      "per_8g": 284083.72,
+      "per_troy_ounce": 1104498.93
     },
     "18k": {
-      "per_gram": 30156.68,
-      "per_8g": 241253.47,
-      "per_troy_ounce": 937977.72
+      "per_gram": 30437.54,
+      "per_8g": 243500.33,
+      "per_troy_ounce": 946713.37
     }
   },
   "sources": {
@@ -35,6 +35,6 @@
   },
   "attribution": "Rates By Exchange Rate API (https://www.exchangerate-api.com)",
   "source_url": "https://www.goldpricetoday.lk/data-sources",
-  "fetched_at": "2026-12-07T13:59:03.460841+00:00",
+  "fetched_at": "2026-12-08T14:46:33.615700+00:00",
   "provider_url": "https://www.goldpricetoday.lk/"
 }
